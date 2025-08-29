@@ -1,0 +1,14 @@
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artwork/api/ArtworkController.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artwork/service/ArtworkService.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artwork/entity/Artwork.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/common/exception/ResourceNotFoundException.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/config/OpenApiConfig.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artist/api/ArtistController.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artwork/repository/ArtworkRepository.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/common/exception/GlobalExceptionHandler.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/DigitalArtGalleryApplication.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artist/repository/ArtistRepository.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artwork/model/ArtworkDTO.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artist/entity/Artist.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artist/model/ArtistDTO.java
+/home/jeremiaslbh/Escritorio/Proyectos/monnet-payments-challenge/src/main/java/com/gallery/api/artist/service/ArtistService.java

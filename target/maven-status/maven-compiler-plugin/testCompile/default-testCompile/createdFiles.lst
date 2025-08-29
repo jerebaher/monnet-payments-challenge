@@ -1,0 +1,4 @@
+com/gallery/api/controller/ArtistControllerTest.class
+com/gallery/api/service/ArtistServiceTest.class
+com/gallery/api/service/ArtworkServiceTest.class
+com/gallery/api/controller/ArtworkControllerTest.class

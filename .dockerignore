@@ -1,0 +1,11 @@
+target/
+!target/digital-art-gallery-1.0.0.jar
+.dockerignore
+Dockerfile
+.git
+.gitignore
+README.md
+.env
+.DS_Store
+node_modules
+*.log

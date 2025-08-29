@@ -1,0 +1,15 @@
+com/gallery/api/artist/model/ArtistDTO.class
+com/gallery/api/config/OpenApiConfig.class
+com/gallery/api/artist/repository/ArtistRepository.class
+com/gallery/api/common/exception/GlobalExceptionHandler$ErrorResponse.class
+com/gallery/api/artwork/api/ArtworkController.class
+com/gallery/api/common/exception/ResourceNotFoundException.class
+com/gallery/api/DigitalArtGalleryApplication.class
+com/gallery/api/artwork/repository/ArtworkRepository.class
+com/gallery/api/artist/entity/Artist.class
+com/gallery/api/artwork/entity/Artwork.class
+com/gallery/api/artist/api/ArtistController.class
+com/gallery/api/artwork/model/ArtworkDTO.class
+com/gallery/api/common/exception/GlobalExceptionHandler.class
+com/gallery/api/artist/service/ArtistService.class
+com/gallery/api/artwork/service/ArtworkService.class
